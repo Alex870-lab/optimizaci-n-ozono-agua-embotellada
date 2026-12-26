@@ -40,12 +40,17 @@ Durante la revisión técnica del proyecto en hoja de cálculo se detectaron y c
 
 ## 📈 Visualizaciones
 
-*(Una vez que subas las imágenes en la carpeta `charts/`, se mostrarán automáticamente aquí)*
+### Operación Continua (n = 28)
+![Operación Continua](charts/01_operacion_continua.png)
 
-- **Operación Continua:** `charts/01_operacion_continua.png`
-- **Paros de Producción (Pausa vs. Reinicio):** `charts/02_paros_pearson.png`
-- **Pérdida por Minuto (5–120 min):** `charts/03_perdida_minuto.png`
-- **Pérdida por Hora (T1 vs. T2):** `charts/04_perdida_hora.png`
+### Paros de Producción: Pausa vs. Reinicio
+![Paros de Producción](charts/02_paros_pearson.png)
+
+### Pérdida de Ozono por Minuto (5–120 min)
+![Pérdida por Minuto](charts/03_perdida_minuto.png)
+
+### Pérdida de Ozono por Hora (T1 Base vs. T2 Extendida)
+![Pérdida por Hora](charts/04_perdida_hora.png)
 
 ---
 
